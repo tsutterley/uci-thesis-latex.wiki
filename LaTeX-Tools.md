@@ -3,9 +3,7 @@ Determines and markups the differences between two latex files.
 Used to track changes in latex similar to standard word processors.  
 	http://latexdiff.berlios.de/  
 	http://mirrors.ibiblio.org/CTAN/support/latexdiff/doc/latexdiff-man.pdf  
-```bash
-sudo port install latexdiff
-```  
+
 Usage:   
 ```bash
 latexdiff old.tex new.tex > diff.tex
